@@ -30,3 +30,6 @@ clc; clear; x = [1 1 1 1]; h = [1 2 3 4]; m = length(x); n = length(h); a=0:1:m-
 
 RESULT:
 Thus, the linear convolution of the two given sequences were performed and its result was verified.
+
+
+
